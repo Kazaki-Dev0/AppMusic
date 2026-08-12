@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppMusic.MainPage"
+             Shell.NavBarIsVisible="False"
+             Background="#41C3D6"
+             >
+
+    <ScrollView>
+        <Grid>
+
+            <!-- Topo com Fundo Azul e Imagem -->
+            <Border BackgroundColor="#41C3D6"
+                    StrokeThickness="0"
+                    HeightRequest="450"
+                    Margin="0, -150, 0, 0">
+                <Image Source="img_girl.png"
+                       Aspect="AspectFill"
+                       VerticalOptions="Start"
+                       HorizontalOptions="Center" />
+            </Border>
+
+            <!-- Container Inferior com Canto Superior Arredondado (Preto) -->
+            <Border BackgroundColor="#000000"
+                    StrokeThickness="0"  
+                    Padding="24,30,24, 10"
+                    VerticalOptions="End"
+                    HorizontalOptions="Center"
+                    
+                    >
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="40,40,0,0" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="20">
+
+                    <!-- Texto Principal -->
+                    <Label FontFamily="DidactGothicRegular"
+                           FontSize="22"
+                           HorizontalTextAlignment="Center"
+                           LineHeight="1.2">
+                        <Label.FormattedText>
+                            <FormattedString>
+                                <Span Text="From the " TextColor="#FFFFFF" FontFamily="DidactGothicRegular" FontSize="32"/>
+                                <Span Text="latest " TextColor="#76D7E6" FontFamily="DidactGothicRegular" FontSize="32"/>
+                                <Span Text="to the " TextColor="#FFFFFF" FontFamily="DidactGothicRegular" FontSize="32"/>
+                                <Span Text="greatest " TextColor="#7CEEFF" FontFamily="DidactGothicRegular" FontSize="32"/>
+                                <Span Text="hits, play your " TextColor="#FFFFFF" FontFamily="DidactGothicRegular" FontSize="32"/>
+                                <Span Text="favorite tracks on " TextColor="#FFFFFF" FontFamily="DidactGothicRegular" FontSize="32"/>
+                                <Span Text="   musium " TextColor="#20A8BD" FontFamily="DidactGothicRegular" FontSize="32"/>
+                                <Span Text="now!" TextColor="#FFFFFF" FontFamily="DidactGothicRegular" FontSize="32"/>
+                            </FormattedString>
+                        </Label.FormattedText>
+                    </Label>
+
+                    <!-- Indicador / Barra do Layout -->
+                    <BoxView HeightRequest="6"
+                             WidthRequest="100"
+                             CornerRadius="2"
+                             HorizontalOptions="Center"
+                             Color="#00C2CB"
+                             Margin="0,0,0,10" />
+
+                    <!-- Botão Get Started -->
+                    <Button Text="Get Started"
+                            FontFamily="MulishBold"
+                            FontSize="16"
+                            TextColor="#FFFFFF"
+                            BackgroundColor="#00C2CB"
+                            CornerRadius="25"
+                            HeightRequest="50"
+                            HorizontalOptions="FillAndExpand"
+                            Clicked="OnGetStartedClicked"
+                            ></Button>
+
+                    <!-- Ícones das Redes Sociais -->
+                    <HorizontalStackLayout HorizontalOptions="Center"
+                                           Spacing="40"
+                                           Margin="0,5,0,0">
+                        <Image Source="twitterp.png"
+                               HeightRequest="24"
+                               WidthRequest="24" />
+                        <Image Source="instagramp.png"
+                               HeightRequest="24"
+                               WidthRequest="24" />
+                        <Image Source="facebookp.png"
+                               HeightRequest="24"
+                               WidthRequest="24" />
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+            </Border>
+
+        </Grid>
+    </ScrollView>
+
+</ContentPage>

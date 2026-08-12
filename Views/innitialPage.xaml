@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppMusic.View.innitialPage"
+             Shell.NavBarIsVisible="True"
+             Shell.BackgroundColor="#121212"
+             Shell.ForegroundColor="#FFFFFF"
+             BackgroundColor="#121212"
+             >
+
+    <ScrollView>
+            <VerticalStackLayout Padding="24,20,24,30" Spacing="10">
+
+
+     
+                <!-- Logo do App -->
+                <Image Source="logo.png"
+                       Aspect="AspectFill"
+                   HeightRequest="254"
+                   WidthRequest="325"
+                   HorizontalOptions="Center"
+                   Margin="0,10,0,10" />
+            
+
+            <!-- Título -->
+                <Label Text="Let’s get you in"
+                   TextColor="#FFFFFF"
+                   FontSize="32"
+                   FontFamily="DidactGothicRegular"
+                   HorizontalTextAlignment="Center"
+                   Margin="0,0,0,10" />
+
+                <!-- Botão Google -->
+                <Border BackgroundColor="Black" StrokeThickness="0" HeightRequest="56">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="16" />
+                    </Border.StrokeShape>
+                    <HorizontalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="12">
+                        <Image Source="google.png" HeightRequest="22" WidthRequest="22" />
+                        <Label Text="Continue with Google" TextColor="#FFFFFF" FontSize="16" VerticalOptions="Center" FontAttributes="Bold" />
+                    </HorizontalStackLayout>
+                </Border>
+
+                <!-- Botão Facebook -->
+                <Border BackgroundColor="Black" StrokeThickness="0" HeightRequest="56">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="16" />
+                    </Border.StrokeShape>
+                    <HorizontalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="12">
+                        <Image Source="fb.png" HeightRequest="22" WidthRequest="22" />
+                    <Label Text="Continue with Facebook" TextColor="#FFFFFF" FontSize="16" VerticalOptions="Center" FontAttributes="Bold"/>
+                    </HorizontalStackLayout>
+                </Border>
+
+                <!-- Botão Apple -->
+                <Border BackgroundColor="Black" StrokeThickness="0" HeightRequest="56" >
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="16" />
+                    </Border.StrokeShape>
+                    <HorizontalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="12">
+                        <Image Source="apple.png" HeightRequest="22" WidthRequest="22" />
+                        <Label Text="Continue with Apple" TextColor="#FFFFFF" FontSize="16" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </Border>
+
+                <!-- Divisor "or" -->
+                <Grid ColumnDefinitions="*, Auto, *" ColumnSpacing="15" Margin="0,10">
+                    <BoxView Grid.Column="0" HeightRequest="1" Color="#2C2C2C" VerticalOptions="Center" />
+                    <Label Grid.Column="1" Text="or" TextColor="#FFFFFF" FontSize="14" VerticalOptions="Center" />
+                    <BoxView Grid.Column="2" HeightRequest="1" Color="#2C2C2C" VerticalOptions="Center" />
+                </Grid>
+
+            <!-- Botão Log in with a password (Com Brilho Cyan) -->
+            <Border BackgroundColor="#06A0B5"
+              StrokeThickness="0"
+              WidthRequest="350"
+              HeightRequest="56"
+              HorizontalOptions="Center">
+
+                <!-- Arredondamento do botão (Radius: 50px) -->
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="30" />
+                </Border.StrokeShape>
+
+                <!-- Sombra/Glow ao redor do botão -->
+                <Border.Shadow>
+                    <Shadow Brush="#39C0D4"
+                     Offset="0,0"
+                     Radius="10"
+                     Opacity="0.9" />
+                </Border.Shadow>
+
+                <!-- Conteúdo do Botão -->
+                <Button Text="Log in with a password"
+                   TextColor="White"
+                   FontSize="18"
+                   FontFamily="MulishBold"
+                   BackgroundColor="Transparent"
+                   HorizontalOptions="Fill"
+                   VerticalOptions="Fill" 
+                         Clicked="OnLoginWithPasswordClicked"
+                        />
+            </Border>
+                
+            <!-- Footer: Sign Up -->
+                <HorizontalStackLayout HorizontalOptions="Center" Spacing="6" Margin="0,10,0,0">
+                    <Label Text="Don’t have an account?" TextColor="#A0A0A0" FontSize="14" />
+                    <Label Text="Sign Up" TextColor="#00C2CB" FontSize="14" FontAttributes="Bold">
+                        
+                    </Label>
+                </HorizontalStackLayout>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    
+</ContentPage>

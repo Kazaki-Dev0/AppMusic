@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppMusic.Views.logginPage"
+             Shell.NavBarIsVisible="True"
+             Shell.BackgroundColor="#121212"
+             Shell.ForegroundColor="#FFFFFF"
+             BackgroundColor="#121212">
+    
+    <ScrollView>
+        <VerticalStackLayout Padding="24,20,24,30" Spacing="10">
+
+
+            <!-- Logo do App -->
+            <Image Source="logo.png"
+                   HeightRequest="215"
+                   WidthRequest="275"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Login to your account"
+                   TextColor="#FFFFFF"
+                   FontSize="28"
+                   FontFamily="DidactGothicRegular"
+                   HorizontalTextAlignment="Center"
+                   Margin="0,0,0,10" />
+
+            <Border BackgroundColor="#1E1E1E" StrokeThickness="0" HeightRequest="56">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12" />
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="Auto, *" Padding="16,0" ColumnSpacing="12">
+                    <Image Grid.Column="0" Source="iconemail.png" HeightRequest="20" WidthRequest="20" VerticalOptions="Center" />
+                    <Entry Grid.Column="1" Placeholder="Email" PlaceholderColor="#ffffff" TextColor="#FFFFFF" Keyboard="Email" VerticalOptions="Center" />
+                </Grid>
+            </Border>
+
+            <!-- Input Senha -->
+            <Border BackgroundColor="#1E1E1E" StrokeThickness="0" HeightRequest="56">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12" />
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="Auto, *, Auto" Padding="16,0" ColumnSpacing="12">
+                    <Image Grid.Column="0" Source="lock.png" HeightRequest="20" WidthRequest="20" VerticalOptions="Center" />
+                    <Entry Grid.Column="1" Placeholder="Password" PlaceholderColor="#ffffff" TextColor="#FFFFFF" IsPassword="True" VerticalOptions="Center" />
+                    <ImageButton Grid.Column="2" Source="eyeoff.png" HeightRequest="20" WidthRequest="20"  VerticalOptions="Center" />
+                </Grid>
+            </Border>
+
+            <!-- Checkbox Remember Me -->
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Start" Margin="0,5">
+                <CheckBox Color="#00C2CB" IsChecked="True" VerticalOptions="Center" />
+                <Label Text="Remember me" TextColor="#FFFFFF" FontSize="14" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <!-- Botão Log in -->
+            <Border BackgroundColor="#06A0B5"
+             StrokeThickness="0"
+             WidthRequest="377"
+             HeightRequest="59"
+             HorizontalOptions="Center">
+
+                <!-- Arredondamento do botão (Radius: 50px) -->
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="30" />
+                </Border.StrokeShape>
+
+                <!-- Sombra/Glow ao redor do botão -->
+                <Border.Shadow>
+                    <Shadow Brush="#39C0D4"
+                Offset="0,0"
+                Radius="10"
+                Opacity="0.9" />
+                </Border.Shadow>
+
+                <!-- Conteúdo do Botão -->
+                <Button Text="Log in"
+            TextColor="White"
+            FontSize="18"
+            FontFamily="MulishBold"
+            BackgroundColor="Transparent"
+            HorizontalOptions="Fill"
+            VerticalOptions="Fill" />
+            </Border>
+
+            <!-- Esqueceu a Senha -->
+            <Label Text="Forgot the password?"
+                   TextColor="#00C2CB"
+                   FontSize="14"
+                   HorizontalTextAlignment="Center"
+                   Margin="0,5">
+                
+            </Label>
+
+            <!-- Divisor "or continue with" -->
+            <Grid ColumnDefinitions="*, Auto, *" ColumnSpacing="12" Margin="0,10">
+                <BoxView Grid.Column="0" HeightRequest="1" Color="#2C2C2C" VerticalOptions="Center" />
+                <Label Grid.Column="1" Text="or continue with" TextColor="#ffffff" FontSize="13" VerticalOptions="Center" FontFamily="DidactGothicRegular"/>
+                <BoxView Grid.Column="2" HeightRequest="1" Color="#2C2C2C" VerticalOptions="Center" />
+            </Grid>
+
+            <!-- Ícones Sociais Arredondados -->
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="20">
+                <Border BackgroundColor="Black" StrokeThickness="0" HeightRequest="50" WidthRequest="50">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="50" />
+                    </Border.StrokeShape>
+                    <Image Source="google.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center" VerticalOptions="Center" />
+                </Border>
+
+                <Border BackgroundColor="Black" StrokeThickness="0" HeightRequest="50" WidthRequest="50">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="50" />
+                    </Border.StrokeShape>
+                    <Image Source="fb.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center" VerticalOptions="Center" />
+                </Border>
+
+                <Border BackgroundColor="Black" StrokeThickness="0" HeightRequest="50" WidthRequest="50">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="50" />
+                    </Border.StrokeShape>
+                    <Image Source="apple.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="Center" VerticalOptions="Center" />
+                </Border>
+            </HorizontalStackLayout>
+
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="6" Margin="0,10,0,0">
+                <Label Text="Don’t have an account?" TextColor="#ffffff" FontSize="14" FontFamily="MulishMedium"/>
+                <Label Text="Sign Up" TextColor="#7CEEFF" FontSize="14" FontAttributes="Bold" FontFamily="MulishBold">
+                    
+                </Label>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
